@@ -12,7 +12,6 @@ ENV/
 saved_emails/
 github_emails/
 received_emails/
-*.txt
 *.csv
 *.json
 
